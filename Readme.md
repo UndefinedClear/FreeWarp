@@ -4,7 +4,7 @@ Get free Warp for your server or VPN without email or phone number verification!
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![GitHub Stars](https://img.shields.io/github/stars/yourusername/yourrepo.svg?style=social)](https://github.com/yourusername/yourrepo)
+[![GitHub Stars](https://img.shields.io/github/stars/UndefinedClear/FreeWarp.svg?style=social)](https://github.com/yourusername/yourrepo)
 
 ---
 
