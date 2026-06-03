@@ -27,7 +27,7 @@ Get free Warp for your server or VPN without email or phone number verification!
 
 #### 1. Clone the repository (optional)
 ```bash
-git clone https://github.com/yourusername/yourrepo.git
+git clone https://github.com/UndefinedClear/FreeWarp.git
 cd yourrepo
 ```
 
@@ -59,6 +59,18 @@ pip install requests datetime
 ```bash
 bash <(curl -sSL https://raw.githubusercontent.com/UndefinedClear/FreeWarp/main/freewarp.bash)
 ```
+
+---
+
+## 🌟 Star History
+
+<a href="https://www.star-history.com/?repos=UndefinedClear%2FFreeWarp&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=UndefinedClear/FreeWarp&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=UndefinedClear/FreeWarp&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=UndefinedClear/FreeWarp&type=date&legend=top-left" />
+ </picture>
+</a>
 
 ---
 
